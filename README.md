@@ -45,7 +45,5 @@ Projects follow a structured **GitFlow 3-environment promotion model** and **Con
 ## Connect
 
 - **GitHub:** [github.com/WBOK-GM](https://github.com/WBOK-GM)
-- **LinkedIn:** [LinkedIn Profile]({{LINKEDIN_URL}})
-- **Email:** `{{CONTACT_EMAIL}}`
-
-> _Before pushing publicly, replace `{{LINKEDIN_URL}}` and `{{CONTACT_EMAIL}}` with your real contact details._
+- **LinkedIn:** [linkedin.com/in/walter-alfonso-martinez](https://www.linkedin.com/in/walter-alfonso-martinez/)
+- **Email:** [waltermauricioalfonso@gmail.com](mailto:waltermauricioalfonso@gmail.com)

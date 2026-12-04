@@ -28,7 +28,7 @@ Projects follow a structured **GitFlow 3-environment promotion model** and **Con
 
 | Project | Role & Stack | Architecture & Security Highlights |
 | :--- | :--- | :--- |
-| **[vaultguard-api](https://github.com/WBOK-GM/vaultguard-api)** | Java 21, Spring Boot 3.4, Spring Security 6, PostgreSQL, Redis, Flyway | Zero-trust secrets vault API with **AES-256-GCM** encryption at rest, **Argon2id** hashing, JWT rotation with **reuse detection**, RBAC (`ADMIN`/`OPERATOR`/`AUDITOR`), tamper-evident **SHA-256 hash-chain audit log**, Bucket4j rate limiting, and Trivy/Semgrep/CodeQL CI gates. |
+| **[guardsec-api](https://github.com/WBOK-GM/guardsec-api)** | Java 21, Spring Boot 3.4, Spring Security 6, PostgreSQL, Redis, Flyway | Zero-trust secrets vault API with **AES-256-GCM** encryption at rest, **Argon2id** hashing, JWT rotation with **reuse detection**, RBAC (`ADMIN`/`OPERATOR`/`AUDITOR`), tamper-evident **SHA-256 hash-chain audit log**, Bucket4j rate limiting, and Trivy/Semgrep/CodeQL CI gates. |
 | **[MedPlatform](https://github.com/WBOK-GM/MedPlatform)** | Java, Spring Boot, Kubernetes, Istio, Docker | Microservices healthcare platform enforcing **Istio mTLS** service-to-service encryption, Kubernetes network isolation, and modular service boundaries. |
 | **[UniLink](https://github.com/WBOK-GM/UniLink)** | Backend Services, REST APIs, Containerized Architecture | University collaboration platform focused on structured API design, role-aware access flows, and maintainable service integration. |
 
